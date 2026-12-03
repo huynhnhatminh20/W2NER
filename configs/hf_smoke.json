@@ -1,0 +1,8 @@
+{
+  "dataset_path": "data/processed/pap_ner_dedup_audited_v2_smoke",
+  "epochs": 2,
+  "run_kind": "hf_smoke",
+  "wandb_mode": "disabled",
+  "early_stopping_patience": 2,
+  "early_stopping_min_epochs": 2
+}

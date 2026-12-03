@@ -1,0 +1,13 @@
+{
+  "experiment": "B0",
+  "baseline_architecture": "bilstm_crf",
+  "baseline_embedding_dim": 200,
+  "baseline_hidden_dim": 256,
+  "baseline_lstm_layers": 1,
+  "baseline_lstm_dropout": 0.0,
+  "baseline_dropout": 0.5,
+  "baseline_lr": 0.001,
+  "batch_size": 8,
+  "accumulation_steps": 1,
+  "gradient_checkpointing": false
+}

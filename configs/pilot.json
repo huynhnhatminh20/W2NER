@@ -1,0 +1,10 @@
+{
+  "dataset_path": "data/processed/pap_ner_dedup_audited_v2_smoke",
+  "epochs": 2,
+  "batch_size": 2,
+  "accumulation_steps": 4,
+  "train_split": "train",
+  "dev_split": "dev",
+  "run_kind": "hf_smoke",
+  "wandb_mode": "disabled"
+}

@@ -1,0 +1,11 @@
+{
+  "dataset_path": "data/processed/phoner_covid19_audited_v1",
+  "encoder_path": "data/pretrained/phobert-base",
+  "epochs": 13,
+  "early_stopping_patience": 3,
+  "early_stopping_min_epochs": 5,
+  "early_stopping_min_delta": 0.0001,
+  "run_kind": "full",
+  "wandb_mode": "disabled",
+  "wandb_project": "phoner-covid19-w2ner"
+}

@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+.env
+data/raw/*
+data/processed/*
+data/pretrained/*
+outputs/*
+!outputs/.gitkeep
+wandb/
+wandbapi.md
+*.pt
+*.safetensors
+.cache/

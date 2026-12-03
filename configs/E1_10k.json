@@ -1,0 +1,8 @@
+{
+  "experiment": "E1",
+  "dataset_path": "data/processed/e1_10k",
+  "legacy_protocol": true,
+  "epochs": 15,
+  "run_kind": "e1_10k",
+  "wandb_mode": "disabled"
+}
